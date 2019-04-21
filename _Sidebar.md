@@ -1,6 +1,6 @@
 # SharpSpan Wiki
 - [**Home**](https://github.com/kris701/SharpSpan/wiki)
-- **SharpSpan.Lists**
+- [**SharpSpan.Lists**](https://github.com/kris701/SharpSpan/wiki/SharpSpan.Lists)
   - [int FindLowestNumberFast](https://github.com/kris701/SharpSpan/wiki/Int-FindLowestNumberFast)
   - [int FindLowestNumberIndexFast](https://github.com/kris701/SharpSpan/wiki/Int-FindLowestNumberIndexFast)
   - [int FindHighestNumberFast](https://github.com/kris701/SharpSpan/wiki/Int-FindHighestNumberFast)
