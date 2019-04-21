@@ -10,7 +10,7 @@ Finds the highest number in a list and returns it.
 
 ## Performance
 
-**LINQ Equivalent:** `YourList.NewList.Max()`
+**LINQ Equivalent:** `YourList.Max()`
 
 **Test Method:** [Standard List Test Method](https://github.com/kris701/SharpSpan/wiki/Test-Methods#list-test-methods)
 
