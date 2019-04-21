@@ -16,7 +16,7 @@ Finds index of the lowest number in the list and returns it.
 
 **SharpSpan Method:** `Number = list.FindLowestNumberIndexFast()`
 
-**Other Method:** `Number = .IndexOf(NewList.Min());`
+**Other Method:** `Number = list.IndexOf(NewList.Min());`
 
 **SharpSpan Method Performance:** 390 Ticks
 
